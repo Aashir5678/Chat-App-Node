@@ -1,9 +1,9 @@
 {
-  "name": "backend",
+  "name": "chatAppNode",
   "version": "1.0.0",
   "main": "server.js",
   "scripts": {
-    "server": "nodemon server.js",
+    "dev": "nodemon server.js",
     "client": "nodemon client.js",
     "tunnel": "ngrok http 3000"
   },
